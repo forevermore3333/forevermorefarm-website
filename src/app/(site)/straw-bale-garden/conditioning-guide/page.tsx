@@ -5,7 +5,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'Straw Bale Conditioning Schedule — 12-Day Guide | Forevermore Farm',
   description:
-    'The complete 12-day straw bale conditioning schedule from certified instructor Concetta West. Learn how to condition straw bales for planting with a day-by-day fertilizer and watering guide.',
+    'The complete 12-day straw bale conditioning schedule from certified instructor Concetta West. A day-by-day fertilizer and watering guide.',
   keywords: [
     'straw bale conditioning schedule',
     'how to condition straw bales',
