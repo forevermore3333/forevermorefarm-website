@@ -316,9 +316,17 @@ export default function Home() {
               <div className="relative h-48 rounded-sm overflow-hidden mb-6">
                 <Image src="/images/property/concetta-hazel-sheep-field.jpg" alt="Concetta in the field with sheep at evening light" fill sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 25vw" className="object-cover" />
               </div>
-              <span className="text-xs font-medium tracking-widest text-farm-tan uppercase">Coming Soon</span>
+              <span className="text-xs font-medium tracking-widest text-farm-tan uppercase">Now Booking</span>
               <h3 className="font-serif text-2xl text-farm-cream mt-2">Farm Stay</h3>
-              <p className="text-farm-cream/60 text-sm mt-3 leading-relaxed">Wake up to roosters. Fall asleep under stars. The tiny home on the property is ready, and a camping area isn&apos;t far behind. Come for a night, leave moving a little slower than you arrived.</p>
+              <p className="text-farm-cream/60 text-sm mt-3 leading-relaxed">Wake up to roosters. Fall asleep under stars. The tiny home on the property is open for stays, booked through Airbnb. Come for a night, leave moving a little slower than you arrived.</p>
+              <a
+                href="https://www.airbnb.com/rooms/1762376706751314284"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block mt-4 text-farm-tan text-sm font-medium tracking-widest uppercase underline underline-offset-4 hover:text-farm-cream transition-colors"
+              >
+                Book on Airbnb
+              </a>
             </div>
             <div className="border border-farm-tan/30 rounded-sm p-8">
               <div className="relative h-48 rounded-sm overflow-hidden mb-6">
@@ -344,7 +352,7 @@ export default function Home() {
       <div id="email-capture">
         <EmailCapture
           headline="Be the first to know."
-          subtitle="Events, workshops, farm stays — announced here first."
+          subtitle="Events, workshops and farm news, announced here first."
         />
       </div>
 
